@@ -64,3 +64,6 @@ The current analysis excludes transactions categorized as `Credit Card Payment` 
 - Improve the dashboard design
 - Add predictive spending analysis
 - Support multiple datasets and currencies
+## Dashboard Preview
+
+![FinSight Dashboard](finsight_dashboard.png)
