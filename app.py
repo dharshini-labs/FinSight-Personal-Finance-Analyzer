@@ -84,18 +84,16 @@ budget = st.sidebar.number_input(
     value=5000.0,
     step=500.0
 )
-col1, col2, col3 = st.columns(3)
 col1, col2, col3, col4 = st.columns(4)
+
 col1.metric("Total Income", f"${income:,.2f}")
 col2.metric("Total Expenses", f"${expenses:,.2f}")
 col3.metric("Net Cash Flow", f"${net_cash_flow:,.2f}")
+
 if savings_rate is not None:
     col4.metric("Savings Rate", f"{savings_rate:.1f}%")
 else:
     col4.metric("Savings Rate", "N/A")
-col1.metric("Total Income", f"${income:,.2f}")
-col2.metric("Total Expenses", f"${expenses:,.2f}")
-col3.metric("Net Cash Flow", f"${net_cash_flow:,.2f}")
 st.divider()
 # Budget vs Actual
 st.subheader("Budget vs Actual")
